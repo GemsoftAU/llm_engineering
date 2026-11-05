@@ -16,6 +16,5 @@
       ]
     }
   },
-  "postCreateCommand": "uv sync"
+  "postCreateCommand": "uv sync && printf '\\nalias cls=\"clear\"\\nalias md=\"mkdir\"\\nalias l=\"ls -l\"\\nalias ll=\"ls -la\"\\nalias lll=\"ls -C\"\\nalias llll=\"ls -CA\"\\n' >> ~/.bashrc"
 }
-
